@@ -1,0 +1,22 @@
+{
+  "name": "chat-memory",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@cloudflare/think": "0.10.0",
+    "@cloudflare/shell": "0.4.0",
+    "@cloudflare/codemode": "0.4.1",
+    "agents": "0.16.2",
+    "ai": "6.0.209",
+    "workers-ai-provider": "3.2.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "wrangler": "4.104.0",
+    "@cloudflare/workers-types": "4.20260624.1",
+    "typescript": "6.0.3"
+  }
+}
